@@ -1,1 +1,6 @@
-Welcome to the de.cinovo.q.connector wiki!
+# Features
+## implemented
+* subscription
+## planned
+* auto reconnect
+* queries
