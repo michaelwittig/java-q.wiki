@@ -1,3 +1,7 @@
+## What is a subscription?
+kdb+tick brings a mechanism to publish/subscribe data. Mostly you will publish parts of a table. Other Q processes can open a connection to the publisher and subscribe for interessting data. More iinformation is given [here](http://www.kx.com/q/d/tick.htm).
+
+## Code
 1. Define the listener.
 <pre><code>
 KXConnectorListener listener = new KXConnectorListener() {
