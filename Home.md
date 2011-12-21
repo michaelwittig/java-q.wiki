@@ -1,7 +1,9 @@
 # Features
 ## implemented
-* subscription
+* subscription for tables using .u.sub[]
+* auto reconnect
 
 ## planned
-* auto reconnect
 * queries
+** support for q dictionaries
+** support for q types
