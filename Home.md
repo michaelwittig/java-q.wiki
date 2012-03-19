@@ -1,3 +1,5 @@
+# Home
+
 # Encapsulation
 **You do not need to be a Q god to use this library!**
 We encapsulate all the q stuff for you! It's just simple java.
