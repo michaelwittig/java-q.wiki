@@ -60,7 +60,9 @@ So. let us add the columns to our table:
 		this.addColumn(this.size);
 	}
 }</code></pre>
+Great! Now we have defined our table. Next step is to acces the table schema, so we will have a look:
 
 ## HowTo: Acces the table / a column
+It is good practice to get the table and then operate on the table and get the columns.
 <pre><code>Table table = MyTable.get(); // get the table
 System.out.println(table.sym.getName()); // get the sym column</code></pre>
