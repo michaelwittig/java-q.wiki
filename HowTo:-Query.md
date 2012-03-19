@@ -28,6 +28,35 @@ for (final TableRow row : table.read(result)) {
 
 // close connection
 kx.disconnect();</code></pre>
+Okay. That was easy. But not very sophisiticated:) Go on!
+
+### sort data
+Now we want our data to be time sorted.
+<pre><code>final Select select = table.select()
+	.column(table.sym())
+	.column(table.time())
+	.column(table.size())
+	.column(table.price())
+	.order(Direction.descending, table.time())
+	.build();</code></pre>
+
+### limit data
+Now we just want to have the last 10 entries.
+<pre><code>final Select select = table.select()
+	.column(table.sym())
+	.column(table.time())
+	.column(table.size())
+	.column(table.price())
+	.order(Direction.descending, table.time())
+	.limit(10)
+	.build();</code></pre>
+Okay. You can also add `.start(100)` to skip the first 100 entries.
+
+No we want to continue and filter our data.
+
+### filter data
+
+### group data
 
 ## Asynchronous
 Not yet supported! Sorry...
