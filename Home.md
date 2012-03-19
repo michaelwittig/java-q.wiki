@@ -15,6 +15,7 @@ We encapsulate all the q stuff for you! It's just simple java.
 # Schema definition
 
 Your schema is defined by code not by text! You get easy refactoring and lesser typos for free:)
+
 [Learn more about how to define your schema with a few lines of code.](https://github.com/cinovo/de.cinovo.q.connector/wiki/HowTo:-Schema)
 <pre><code>final MyTable table = MyTable.get();</code></pre>
 
@@ -56,5 +57,3 @@ kx.disconnect();</code></pre>
 ### Subscription for tables using .u.sub[]
 
 [Learn more about how to subscribe to q kdb+tick environement.](https://github.com/cinovo/de.cinovo.q.connector/wiki/HowTo:-Subscription)
-
-* Auto reconnect
