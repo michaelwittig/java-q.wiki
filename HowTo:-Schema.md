@@ -66,3 +66,6 @@ Great! Now we have defined our table. Next step is to acces the table schema, so
 It is good practice to get the table and then operate on the table and get the columns.
 <pre><code>Table table = MyTable.get(); // get the table
 System.out.println(table.sym.getName()); // get the sym column</code></pre>
+
+## Code
+[MyTable example](https://github.com/cinovo/de.cinovo.q.connector/blob/master/de.cinovo.q.connector/demo/de/cinovo/q/connector/demo/tabledefinition/MyTable.java)
