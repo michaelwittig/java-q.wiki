@@ -17,8 +17,23 @@ A simple approach is to create a Java class, extend ATable to get some basic fun
 		super("mytable");
 	}
 }</code></pre>
+Okay. A table without columns doesn't make a lot of sense, so we need to add columns:
 
 ## HowTo: Add a column
+Let's assume we want to have four columns. We must provide two informations for every column;
+* type
+* name
+What types are available:
+* SymbolColumn
+* FloatColumn
+* RealColumn
+* IntegerColumn
+* LongColumn
+* TimeColumn
+* TimestampColumn
+The types are named equal to the types in q!
+
+So. let us add the columns to our table:
 <pre><code>public final class MyTable extends ATable {
 
 	[...]Stuff from above[...]
