@@ -1,5 +1,7 @@
 # Home
 
+Hej folks! Again and again we have to interact with a kdb+ and kdb+tick. The guys from KX Systems provide us [c.java](http://code.kx.com/wsvn/code/kx/kdb%2B/c/kx/c.java) to interact with their product. You might experienced that c.java is not really using an object oriented style, so we started to write our own wrapper and called it Q Connector. Fell free to create [Issues](https://github.com/cinovo/de.cinovo.q.connector/issues) if something is missing for you. And now: have fun:) 
+
 [Learn more about the Features.](https://github.com/cinovo/de.cinovo.q.connector/wiki/Features)
 
 ## Encapsulation
