@@ -55,19 +55,20 @@ Okay. You can also add `.start(100)` to skip the first 100 entries.
 No we want to continue and filter our data.
 
 ### filter data
-Every column provides some filter possibilities. based on the type you can filter:
-**Nominal (Symbol) **
+Every column provides some filter possibilities. Based on the type you can filter:
 
-* filterEqualTo: Column or value
-* filterNotEqualTo: Column or value
-* filterIn: List of values
+**Nominal (Symbol)**
 
-**Ordinal (All except Symbol) **
+* filterEqualTo(Column or value)
+* filterNotEqualTo(Column or value)
+* filterIn(List of values)
 
-* filterGreaterThan: Column or value
-* filterGreaterOrEqualThan: Column or value
-* filterSmallerOrEqualThan: Column or value
-* filterSmallerThan: Column or value
+**Ordinal (All except Symbol)**
+
+* filterGreaterThan(Column or value)
+* filterGreaterOrEqualThan(Column or value)
+* filterSmallerOrEqualThan(Column or value)
+* filterSmallerThan(Column or value)
 
 Here we filter just a few symbols:
 <pre><code>final Select select = table.select()
@@ -87,6 +88,28 @@ Here we filter sizes greater than 10:
 	.build();</code></pre>
 
 ### group data
+Every column provides some grouping possibilities. Based on the type you can group:
+
+**Nominal (Symbol)**
+
+* first()
+* last()
+* count()
+
+**Ordinal (All except Symbol)**
+
+* min()
+* max()
+* avg()
+* sum()
+* xbar(LongValue)
+
+For example we group by symbol and calculate the average price and the  sum of sizes per smbol.
+<pre><code>final Select select = table.select()
+	.column(table.size().sum())
+	.column(table.price().avg())
+	.group(table.sym().group())
+	.build();</code></pre>
 
 ## Asynchronous
 Not yet supported! Sorry...
