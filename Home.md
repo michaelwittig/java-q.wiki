@@ -15,6 +15,7 @@ We encapsulate all the q stuff for you! It's just simple java.
 # Schema definition
 
 [Learn more about how to define your schema with a few lines of code.](https://github.com/cinovo/de.cinovo.q.connector/wiki/HowTo:-Schema)
+
 Your schema is defined by code not by text! You get easy refactoring and lesser typos for free:)
 <pre><code>final MyTable table = MyTable.get();</code></pre>
 
@@ -24,6 +25,7 @@ Your schema is defined by code not by text! You get easy refactoring and lesser 
 ###  queries using select ... by ... from ... where ...
 
 [Learn more about how to create a q query.](https://github.com/cinovo/de.cinovo.q.connector/wiki/HowTo:-Query)
+
 <pre><code>MyTable table = MyTable.get();
 
 // create select
@@ -55,4 +57,7 @@ kx.disconnect();</code></pre>
 ## Asynchronous Access
 
 ### Subscription for tables using .u.sub[]
+
+[Learn more about how to subscribe to q kdb+tick environement.](https://github.com/cinovo/de.cinovo.q.connector/wiki/HowTo:-Subscription)
+
 * Auto reconnect
