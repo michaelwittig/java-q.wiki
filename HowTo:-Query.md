@@ -55,6 +55,36 @@ Okay. You can also add `.start(100)` to skip the first 100 entries.
 No we want to continue and filter our data.
 
 ### filter data
+Every column provides some filter possibilities. based on the type you can filter:
+**Nominal (Symbol) **
+
+* filterEqualTo: Column or value
+* filterNotEqualTo: Column or value
+* filterIn: List of values
+
+**Ordinal (All except Symbol) **
+
+* filterGreaterThan: Column or value
+* filterGreaterOrEqualThan: Column or value
+* filterSmallerOrEqualThan: Column or value
+* filterSmallerThan: Column or value
+
+Here we filter just a few symbols:
+<pre><code>final Select select = table.select()
+	.column(table.sym())
+	.column(table.time())
+	.column(table.size())
+	.column(table.price())
+	.filter(table.sym().filterIn(SymbolValue.froms(new String[] {"AAA", "BBB"})))
+	.build();</code></pre>
+Here we filter sizes greater than 10:
+<pre><code>final Select select = table.select()
+	.column(table.sym())
+	.column(table.time())
+	.column(table.size())
+	.column(table.price())
+	.filter(table.size().filterGreaterOrEqualThan(IntegerlValue.from(10)))
+	.build();</code></pre>
 
 ### group data
 
