@@ -1,6 +1,6 @@
 # Home
 
-# Encapsulation
+## Encapsulation
 **You do not need to be a Q god to use this library!**
 We encapsulate all the q stuff for you! It's just simple java.
 <pre><code>Select select = trade.select()
@@ -12,7 +12,7 @@ We encapsulate all the q stuff for you! It's just simple java.
 	.order(Direction.descending, time)
 	.build();</code></pre>
 
-# Schema definition
+## Schema definition
 
 Your schema is defined by code not by text! You get easy refactoring and lesser typos for free:)
 
