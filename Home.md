@@ -1,5 +1,7 @@
 # Home
 
+[Learn more about the Features.](https://github.com/cinovo/de.cinovo.q.connector/wiki/Features)
+
 ## Encapsulation
 **You do not need to be a Q god to use this library!**
 We encapsulate all the q stuff for you! It's just simple java.
