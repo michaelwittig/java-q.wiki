@@ -15,7 +15,7 @@ We encapsulate all the q stuff for you! It's just simple java.
 # Schema definition
 Your schema is defined by code not by text! You get easy refactoring and lesser typos for free:)
 <pre><code>final MyTable table = MyTable.get();</code></pre>
-Learn more about how to define your schema with a few lines of code. [HowTo:-Schema]
+[Learn more about how to define your schema with a few lines of code.](https://github.com/cinovo/de.cinovo.q.connector/wiki/HowTo:-Schema)
 
 ## Synchronous Access
 
