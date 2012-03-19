@@ -23,7 +23,7 @@ Your schema is defined by code not by text! You get easy refactoring and lesser 
 
 ## Synchronous Access
 
-###  queries using select ... by ... from ... where ...
+###  Queries using select
 
 [Learn more about how to create a q query.](https://github.com/cinovo/de.cinovo.q.connector/wiki/HowTo:-Query)
 <pre><code>MyTable table = MyTable.get();
@@ -56,6 +56,6 @@ kx.disconnect();</code></pre>
 
 ## Asynchronous Access
 
-### Subscription for tables using .u.sub[]
+### Subscription using .u.sub[]
 
 [Learn more about how to subscribe to q kdb+tick environement.](https://github.com/cinovo/de.cinovo.q.connector/wiki/HowTo:-Subscription)
