@@ -6,7 +6,7 @@ Hej folks! Again and again we have to interact with a [kdb+](http://kx.com/kdb+.
 
 ## Encapsulation
 **You do not need to be a Q god to use this library!**
-We encapsulate all the q stuff for you! It's just simple java.
+We encapsulate all the q stuff for you! It's just simple Java. Look at the folowing example. Have you ever seen [Q-SQL](http://code.kx.com/wiki/JB:QforMortals/queries_q_sql) so Java pretty?
 <pre><code>Select select = trade.select()
 	.column(size.sum())
 	.column(price.avg())
