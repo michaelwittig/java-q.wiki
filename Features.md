@@ -1,6 +1,6 @@
 # Features
 
 * Schema definition
-* Synchronous Access
-* Asynchronous Access
+* Synchronous access
+* Asynchronous access
 
