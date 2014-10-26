@@ -61,7 +61,9 @@ final Select select = table.select()
 	.column(table.price())
 	.order(Direction.descending, table.time())
 	.limit(10)
-	.build();</code></pre>
+	.build();
+```
+
 Okay. You can also add `.start(100)` to skip the first 100 entries.
 
 No we want to continue and filter our data.
