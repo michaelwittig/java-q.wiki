@@ -6,26 +6,26 @@ kdb+tick brings a mechanism to publish/subscribe data. Mostly you will publish p
 1. Define the listener.
 
 ```java
-KXConnectorListener listener = new KXConnectorListener() {
-  @Override
-  public void exception(KXException e) {
-    // ...
-  }
-  @Override
-  public void error(KXError e) {
-    // ...
-  }
-  @Override
-  public void dataReceived(String handle, KXTable data) {
-    System.out.println(data);
-  }
-};
+QConnectorListener listener = new QConnectorListener() {
+	@Override
+	public void exception(QConnectorException e) {
+		// ...
+	}
+	@Override
+	public void error(QConnectorError e) {
+		// ...
+	}
+	@Override
+	public void resultReceived(String handle, Result data) {
+		System.out.println(data);
+	}
+};		
 ```
 
 2. Create and start the connector
 
 ```java
-KXConnector c = KXConnectorFactory.create(listener , "localhost", 5010, true);
+QConnectorAsync c = QConnectorFactory.create(listener , "localhost", 5010, true);
 c.connect();
 ```
 
