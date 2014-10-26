@@ -6,6 +6,9 @@ kdb+tick brings a mechanism to publish/subscribe data. Mostly you will publish p
 1. Define the listener.
 
 ```java
+// static table definition
+final MyTable table = MyTable.get();
+
 QConnectorListener listener = new QConnectorListener() {
 	@Override
 	public void exception(QConnectorException e) {
@@ -16,8 +19,13 @@ QConnectorListener listener = new QConnectorListener() {
 		// ...
 	}
 	@Override
-	public void resultReceived(String handle, Result data) {
-		System.out.println(data);
+	public void resultReceived(String handle, Result result) {
+		for (final TableRow row : table.read(result)) {
+			System.out.println(row.get(table.time()));
+			System.out.println(row.get(table.sym()));
+			System.out.println(row.get(table.price()));
+			System.out.println(row.get(table.size()));
+		}
 	}
 };		
 ```
@@ -32,7 +40,7 @@ c.connect();
 3. Subscribe to trades and quotes for the Smbols FGBL, FGBM and FGBS.
 
 ```java
-c.subscribe("MyFirstSub", new String[] {"trades", "quotes"}, new String[] {"FGBL", "FGBM", "FGBS"});
+c.subscribe("MyFirstSub", new String[] {"mytable"}, new String[] {"FGBL", "FGBM", "FGBS"});
 ```
 
 4. Just wait a couple of seconds and then close the connection.
