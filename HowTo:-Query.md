@@ -105,7 +105,7 @@ final Select select = table.select()
 	.column(table.time())
 	.column(table.size())
 	.column(table.price())
-	.filter(table.size().filterGreaterOrEqualThan(IntegerlValue.from(10)))
+	.filter(table.size().filterGreaterOrEqualThan(IntegerValue.from(10)))
 	.build();
 ```
 
