@@ -1,7 +1,9 @@
 # HowTo: Schema
 
-A simple approach is to create a Java class, extend ATable to get some basic functionality and make the class a singleton. So what? You like to read code, here it comes:
-<pre><code>public final class MyTable extends ATable {
+A simple approach is to create a Java class, extend `ATable` to get some basic functionality and make the class a singleton. So what? You like to read code, here it comes:
+
+```java
+public final class MyTable extends ATable {
 	/** Instance. */
 	private static final MyTable INSTANCE = new MyTable();
 
@@ -16,10 +18,13 @@ A simple approach is to create a Java class, extend ATable to get some basic fun
 	private MyTable() {
 		super("mytable");
 	}
-}</code></pre>
+}
+```
+
 Okay. A table without columns doesn't make a lot of sense, so we need to add columns:
 
-## HowTo: Add a column
+## Add a column
+
 Let's assume we want to have four columns. We must provide the type and name for every column!
 
 **What types are available:**
@@ -35,7 +40,9 @@ Let's assume we want to have four columns. We must provide the type and name for
 _The types are named equal to the types in q!_
 
 So. let us add the columns to our table:
-<pre><code>public final class MyTable extends ATable {
+
+```java
+public final class MyTable extends ATable {
 
 	[...]Stuff from above[...]
 
@@ -59,13 +66,18 @@ So. let us add the columns to our table:
 		this.addColumn(this.price);
 		this.addColumn(this.size);
 	}
-}</code></pre>
-Great! Now we have defined our table. Next step is to acces the table schema, so we will have a look:
+}
+```
 
-## HowTo: Acces the table / a column
+Great! Now we have defined our table. Next step is to access the table schema, so we will have a look:
+
+## Acces the table / a column
 It is good practice to get the table and then operate on the table and get the columns.
-<pre><code>Table table = MyTable.get(); // get the table
-System.out.println(table.sym.getName()); // get the sym column</code></pre>
+
+```java
+Table table = MyTable.get(); // get the table
+System.out.println(table.sym.getName()); // get the sym column
+```
 
 ## Code
 [MyTable example](https://github.com/cinovo/de.cinovo.q.connector/blob/master/de.cinovo.q.connector/demo/de/cinovo/q/connector/demo/tabledefinition/MyTable.java)
