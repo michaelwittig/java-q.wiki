@@ -80,4 +80,5 @@ System.out.println(table.sym.getName()); // get the sym column
 ```
 
 ## Code
-[MyTable example](https://github.com/cinovo/de.cinovo.q.connector/blob/master/de.cinovo.q.connector/demo/de/cinovo/q/connector/demo/tabledefinition/MyTable.java)
+[MyTable example]
+(https://github.com/michaelwittig/java-q/blob/master/src/test/java/info/michaelwittig/javaq/demo/tabledefinition/MyTable.java)
