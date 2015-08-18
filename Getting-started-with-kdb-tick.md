@@ -1,4 +1,4 @@
-## Download and run q/kdb
+## Download and run q/kdb+
 
 Visit http://kx.com/software-download.php and download q for your operating system. Unzip the archive. Depending on your operating system you find a folder called:
 
